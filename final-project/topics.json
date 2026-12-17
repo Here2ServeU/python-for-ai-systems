@@ -1,0 +1,5 @@
+[
+  {"topic": "Variables", "question": "Which type stores text?", "answer": "str"},
+  {"topic": "Loops", "question": "Which loop repeats over a list?", "answer": "for"},
+  {"topic": "Dictionaries", "question": "What shape is JSON in Python?", "answer": "dict"}
+]
